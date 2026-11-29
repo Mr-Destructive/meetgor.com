@@ -1,16 +1,16 @@
 ---
+newsletter: techstructive-weekly-121
+type: links
+slug: github-actions-accept-invalid-yam
+image_url: ""
+source: newsletter
+tags: 
+description: "GitHub Actions accept invalid YAM"
+hash: 4033ce2d6b913309d4c4621a2ed51adf59dda1f7e1b1eab0208344a57b209262
 title: "GitHub Actions accept invalid YAM"
 date: 2026-11-27
 link: "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/"
 status: published
-image_url: ""
-source: newsletter
-newsletter: techstructive-weekly-121
-type: links
-slug: github-actions-accept-invalid-yam
-tags:
-description: "GitHub Actions accept invalid YAM"
-hash: 511e6acfc75684a6a064ae5c00f74a31f05196a288bcc79affdff9e2ebced787
 ---
 My thoughts on [GitHub Actions accept invalid YAM](https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/): GitHub Actions accept invalid YAM
 

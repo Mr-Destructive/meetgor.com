@@ -1,16 +1,16 @@
 ---
+type: links
+hash: cb09359822ef2bfb8bbe6d7ab60170b15b21a76887defbb7ef339fd016e1b799
 title: "What’s left for software developers"
 date: 2026-11-27
 link: "https://www.mooreds.com/wordpress/archives/3757"
 status: published
+newsletter: techstructive-weekly-121
+slug: what-s-left-for-software-developers
+tags: 
+description: "What’s left for software developers"
 image_url: ""
 source: newsletter
-newsletter: techstructive-weekly-121
-type: links
-slug: what-s-left-for-software-developers
-tags:
-description: "What’s left for software developers"
-hash: e28c97dc15af3ae94db19e6b57f4801a8d3dd60b97591ce180a002d2083a058a
 ---
 My thoughts on [What’s left for software developers](https://www.mooreds.com/wordpress/archives/3757): What’s left for software developers
 

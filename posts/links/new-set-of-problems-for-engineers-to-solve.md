@@ -1,16 +1,16 @@
 ---
 title: "New set of problems for engineers to solve"
 date: 2026-11-27
-link: "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve"
 status: published
-image_url: "https://katelynlesse.com/blog/new-problems-for-engineers-to-solve/opengraph-image?827db79d5184d391"
-source: newsletter
 newsletter: techstructive-weekly-121
 type: links
+tags: 
+hash: cb5b6dd735d8b4def69aeccc28e1ecf0a854fa975a804ec83ccfb84f7837a2da
+link: "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve"
+image_url: "https://katelynlesse.com/blog/new-problems-for-engineers-to-solve/opengraph-image?827db79d5184d391"
+source: newsletter
 slug: new-set-of-problems-for-engineers-to-solve
-tags:
 description: "AI just isn't going to be able to create the incredible outcomes it's capable of creating unless software engineers solve problems to make it possible."
-hash: 7980952d587451357f882888d629df7653ed6a6cf87a8f6d265921fa11500efb
 ---
 My thoughts on [New set of problems for engineers to solve](https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve): New set of problems for engineers to solve
 

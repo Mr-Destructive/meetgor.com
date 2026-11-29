@@ -1,16 +1,16 @@
 ---
-title: "Riemann Hypothesis"
-date: 2026-11-27
-link: "https://youtu.be/d6c6uIyieoo"
-status: published
-image_url: "https://i.ytimg.com/vi/d6c6uIyieoo/hqdefault.jpg"
-source: newsletter
 newsletter: techstructive-weekly-121
 type: links
 slug: riemann-hypothesis
-tags:
 description: "Riemann Hypothesis"
-hash: 9b4a109ce212ee45be8b265fdd621a6d679b8c877705c3ce316ce4b4685e02aa
+hash: 9c398a331ecfa2febdf42f73786ce582687cb0525686ba1aff5045f24d3f80c0
+status: published
+image_url: "https://i.ytimg.com/vi/d6c6uIyieoo/hqdefault.jpg"
+source: newsletter
+tags: 
+title: "Riemann Hypothesis"
+date: 2026-11-27
+link: "https://youtu.be/d6c6uIyieoo"
 ---
 My thoughts on [Riemann Hypothesis](https://youtu.be/d6c6uIyieoo): Riemann Hypothesis
 

@@ -1,15 +1,15 @@
 ---
+source: newsletter
+canonical_url: https://techstructively.substack.com/p/techstructive-weekly-121
+description: "Building new things, understanding different domains, seeing the mathematical revolution with AI among the other things read, watched and learnt in the week from 22nd to 28th November 2026"
+hash: 9a9f5f3215ab96210646c61c39c0e67d860c9e066200668c81f9b24b54c9db16
+status: published
+tags: ["newsletter", "substack"]
 title: "Techstructive Weekly #121"
 date: 2026-11-27
 slug: techstructive-weekly-121
 type: newsletter
-status: published
-source: newsletter
-canonical_url: https://techstructively.substack.com/p/techstructive-weekly-121
-description: "Building new things, understanding different domains, seeing the mathematical revolution with AI among the other things read, watched and learnt in the week from 22nd to 28th November 2026"
-tags: ["newsletter", "substack"]
 ---
-
 ## Week #121
 
 It was a exciting week. I created a lot of things (slop + brainstormed slop). I don’t know if that is slop or not, but I think it is because I haven’t reviewed all the code nor do I want to, because it was working, with some limitations of course.

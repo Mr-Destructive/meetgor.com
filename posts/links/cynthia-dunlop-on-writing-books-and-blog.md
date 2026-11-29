@@ -1,16 +1,16 @@
 ---
-title: "Cynthia dunlop on writing books and blog"
 date: 2026-11-27
-link: "https://www.ssp.sh/blog/cynthia-dunlop-writing-books/"
-status: published
 image_url: "https://www.ssp.sh/blog/cynthia-dunlop-writing-books/featured-image.webp"
 source: newsletter
 newsletter: techstructive-weekly-121
 type: links
-slug: cynthia-dunlop-on-writing-books-and-blog
-tags:
+tags: 
 description: "How Cynthia Dunlop wrote six books: her writing workflow, note-taking, editing, tools, and how to use AI without letting LLMs homogenize your voice."
-hash: c25192be10c697eb25d5330d442f54f330859ca2fd043c35de7427b18b0c43ac
+hash: d26793de6722818cbc397f4b6068568cea6284eec720bfb17e2b4c9d5155b2c0
+title: "Cynthia dunlop on writing books and blog"
+link: "https://www.ssp.sh/blog/cynthia-dunlop-writing-books/"
+status: published
+slug: cynthia-dunlop-on-writing-books-and-blog
 ---
 My thoughts on [Cynthia dunlop on writing books and blog](https://www.ssp.sh/blog/cynthia-dunlop-writing-books/): Cynthia dunlop on writing books and blog
 

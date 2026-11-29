@@ -5,12 +5,12 @@ link: "https://youtu.be/HQlk9RGx2dk"
 status: published
 image_url: "https://i.ytimg.com/vi/HQlk9RGx2dk/hqdefault.jpg"
 source: newsletter
+slug: google-cooking-with-neon
+tags: 
 newsletter: techstructive-weekly-121
 type: links
-slug: google-cooking-with-neon
-tags:
 description: "Google cooking with Neon?"
-hash: 1da0bb105222eb72ea461403e9d664fc43a8d417cb8e43e6b04e5e74e73a6216
+hash: da51b0dc269181a8a412a9217718e605c0d6108c684367fa99ebeba65ee2f101
 ---
 My thoughts on [Google cooking with Neon?](https://youtu.be/HQlk9RGx2dk): Google cooking with Neon?
 

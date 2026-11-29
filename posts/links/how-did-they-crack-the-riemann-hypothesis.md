@@ -1,16 +1,16 @@
 ---
-title: "How did they crack the Riemann hypothesis"
-date: 2026-11-27
-link: "https://youtu.be/PjGlt3y-Nco?"
-status: published
-image_url: "https://i.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg"
 source: newsletter
-newsletter: techstructive-weekly-121
 type: links
 slug: how-did-they-crack-the-riemann-hypothesis
-tags:
+tags: 
 description: "How did they crack the Riemann hypothesis"
-hash: 2151d448c08c92f75c388fdf626c8ef4e5188af4efae1bd8bba8849f9a4a0de0
+date: 2026-11-27
+image_url: "https://i.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg"
+newsletter: techstructive-weekly-121
+hash: d744d2be333469f803a46fbbcc21fb8a12a42d5424276fe35e682a0ac7b19f5d
+title: "How did they crack the Riemann hypothesis"
+link: "https://youtu.be/PjGlt3y-Nco?"
+status: published
 ---
 My thoughts on [How did they crack the Riemann hypothesis](https://youtu.be/PjGlt3y-Nco?): How did they crack the Riemann hypothesis
 

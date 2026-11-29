@@ -1,16 +1,16 @@
 ---
+newsletter: techstructive-weekly-121
+slug: mitchel-hashimoto-on-the-standup
+hash: 1f95cbce40ca087ccc987dbc68bbdbb9d5b5dfe3af878ec90b8a76f53250893d
 title: "Mitchel Hashimoto on the standup"
-date: 2026-11-27
 link: "https://youtu.be/PEuGhjZnScI"
 status: published
 image_url: "https://i.ytimg.com/vi/PEuGhjZnScI/hqdefault.jpg"
 source: newsletter
-newsletter: techstructive-weekly-121
 type: links
-slug: mitchel-hashimoto-on-the-standup
-tags:
+tags: 
 description: "Mitchel Hashimoto on the standup"
-hash: c04cc9f4d33735f03c3c56f8205101e7a60a68a4ef3fc4624ebc890da7f4668d
+date: 2026-11-27
 ---
 My thoughts on [Mitchel Hashimoto on the standup](https://youtu.be/PEuGhjZnScI): Mitchel Hashimoto on the standup
 
