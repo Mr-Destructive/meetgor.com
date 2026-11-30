@@ -1,12 +1,12 @@
 ---
+date: 2026-01-24
+type: links
 link: https://eric-sandosham.medium.com/my-one-year-writing-journey-9dc4104676b4
 title: One-Year Writing Journey
 status: published
 slug: one-year-writing-journey
 tags: 
 hash: 6fe4d7f7af5fa20327786a4821081bbbfbb9cff69597b0c371870426e1614d06
-date: 2026-01-24
-type: links
 ---
 # One-Year Writing Journey
 
