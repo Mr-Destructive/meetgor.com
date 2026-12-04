@@ -1,14 +1,14 @@
 ---
-date: 2026-10-16
-type: links
-title: "AI is a tool, using it well takes skills"
 status: published
 link: "https://yyhh.org/blog/2026/10/ai-is-a-tool/"
 description: "A response to Rich Hickey's \"'AI' is Not a Tool\": automation and tool use can coexist, and wielding an LLM well requires skill, feedback, and judgment."
 hash: d2c063edeb1719d71adb51ba32f759adc7e547c34abf973b7192aba962858109
-tags: 
 source: newsletter
 slug: ai-is-a-tool-using-it-well-takes-skills
+date: 2026-10-16
+type: links
+title: "AI is a tool, using it well takes skills"
+tags: 
 newsletter: techstructive-weekly-115
 image_url: ""
 ---
