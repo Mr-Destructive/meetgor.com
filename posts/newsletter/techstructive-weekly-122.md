@@ -2,14 +2,14 @@
 title: "Techstructive Weekly #122"
 date: 2026-12-04
 slug: techstructive-weekly-122
+canonical_url: https://techstructively.substack.com/p/techstructive-weekly-122
+description: "Reading and watching the agentic era in full swing, with the year coming to end, people slowing down, among the other things learnt and created in the week from 29th November to 5th December 2026"
+hash: 7cea3375732bf797b1233bcccf57f98e3e367f143e9bfd6b524591570c437f6e
 type: newsletter
 status: published
 source: newsletter
-canonical_url: https://techstructively.substack.com/p/techstructive-weekly-122
-description: "Reading and watching the agentic era in full swing, with the year coming to end, people slowing down, among the other things learnt and created in the week from 29th November to 5th December 2026"
 tags: ["newsletter", "substack"]
 ---
-
 ## Week #122
 
 It was a good week, with more things to build and learn. I was busy with ideating things on which problems to solve. I don’t have much to say but a lot to build.

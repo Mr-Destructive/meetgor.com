@@ -1,16 +1,16 @@
 ---
+slug: the-cs50-show-season-1-episode-4
+tags: 
+description: "The CS50 Show: Season 1, Episode 4"
+status: published
+image_url: "https://i.ytimg.com/vi/Gk8_b3HgUJs/hqdefault.jpg"
+newsletter: techstructive-weekly-122
+hash: a85fd0e5c2f6f7f4f0ee55be7ebedd8823c6e2750728d8bedd6164ca162f0987
 title: "The CS50 Show: Season 1, Episode 4"
 date: 2026-12-04
 link: "https://youtu.be/Gk8_b3HgUJs"
-status: published
-image_url: "https://i.ytimg.com/vi/Gk8_b3HgUJs/hqdefault.jpg"
 source: newsletter
-newsletter: techstructive-weekly-122
 type: links
-slug: the-cs50-show-season-1-episode-4
-tags:
-description: "The CS50 Show: Season 1, Episode 4"
-hash: 23d63782fa2dbf86d8e41c5bf80425c0d1893fdca095b91f6e774db75b5b7cb3
 ---
 My thoughts on [The CS50 Show: Season 1, Episode 4](https://youtu.be/Gk8_b3HgUJs): The CS50 Show: Season 1, Episode 4
 

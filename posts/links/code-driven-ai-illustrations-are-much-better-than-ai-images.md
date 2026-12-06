@@ -1,16 +1,16 @@
 ---
 title: "Code driven AI illustrations are much better than AI images"
 date: 2026-12-04
-link: "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
 status: published
 image_url: "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
-source: newsletter
 newsletter: techstructive-weekly-122
 type: links
-slug: code-driven-ai-illustrations-are-much-better-than-ai-images
-tags:
 description: "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …"
-hash: fcfdf04e9082d5c7ad7694894b4dbfc7b73047f2f1fd59795f95fbfce0728ff8
+hash: e5d16b911281c0a8255c62ffe4737a2283e51e14096d68f4121a481c321d6f39
+link: "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+source: newsletter
+slug: code-driven-ai-illustrations-are-much-better-than-ai-images
+tags: 
 ---
 My thoughts on [Code driven AI illustrations are much better than AI images](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/): Code driven AI illustrations are much better than AI images
 

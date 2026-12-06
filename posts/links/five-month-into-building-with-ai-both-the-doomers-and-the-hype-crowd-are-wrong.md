@@ -1,16 +1,16 @@
 ---
-title: "Five Month into building with AI: Both the doomers and the hype crowd are wrong"
+tags: 
 date: 2026-12-04
 link: "https://drawsolve.com/blog/building-with-ai"
-status: published
 image_url: "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png"
-source: newsletter
 newsletter: techstructive-weekly-122
 type: links
 slug: five-month-into-building-with-ai-both-the-doomers-and-the-hype-crowd-are-wrong
-tags:
 description: "I Quit My Big Tech Job to Build with AI. Here's What I Learned."
-hash: 0cfb31749cfee72771b594673b84ffec40e831a59f6c932af2537fde571f3c9d
+hash: 66d985fed318a81066fc9f8147715fbfe63fffead36354049e99085cedd20725
+title: "Five Month into building with AI: Both the doomers and the hype crowd are wrong"
+status: published
+source: newsletter
 ---
 My thoughts on [Five Month into building with AI: Both the doomers and the hype crowd are wrong](https://drawsolve.com/blog/building-with-ai): Five Month into building with AI: Both the doomers and the hype crowd are wrong
 

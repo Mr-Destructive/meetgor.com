@@ -1,16 +1,16 @@
 ---
-title: "Creator of cURL on Rust Rewrite"
+slug: creator-of-curl-on-rust-rewrite
+description: "Creator of cURL on Rust Rewrite"
+hash: 60e7c6c99ee3bb9d2088bfec6c832884f1a194aebaaae14b1c2a9a8310ec07de
 date: 2026-12-04
-link: "https://youtu.be/Z1LfiSySa2Y"
 status: published
 image_url: "https://i.ytimg.com/vi/Z1LfiSySa2Y/hqdefault.jpg"
 source: newsletter
 newsletter: techstructive-weekly-122
 type: links
-slug: creator-of-curl-on-rust-rewrite
-tags:
-description: "Creator of cURL on Rust Rewrite"
-hash: fd03e952cd3d820c822b7c263717508ec3fc2815a3546d9d640d6e195b91c7c3
+tags: 
+title: "Creator of cURL on Rust Rewrite"
+link: "https://youtu.be/Z1LfiSySa2Y"
 ---
 My thoughts on [Creator of cURL on Rust Rewrite](https://youtu.be/Z1LfiSySa2Y): Creator of cURL on Rust Rewrite
 

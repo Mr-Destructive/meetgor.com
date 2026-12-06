@@ -1,16 +1,16 @@
 ---
-title: "Coding is solved: Now what do we do? Simon Wilison on the Lenny’s Podcast"
+newsletter: techstructive-weekly-122
+slug: coding-is-solved-now-what-do-we-do-simon-wilison-on-the-lenny-s-podcast
+description: "Coding is solved: Now what do we do? Simon Wilison on the Lenny’s Podcast"
+hash: bb53db57d5e5d719b97b1ca68dddc871ffc5aa86d751db6ed904f9952a3fb5a3
 date: 2026-12-04
 link: "https://youtu.be/izuAcwXLDso"
 status: published
 image_url: "https://i.ytimg.com/vi/izuAcwXLDso/hqdefault.jpg"
 source: newsletter
-newsletter: techstructive-weekly-122
 type: links
-slug: coding-is-solved-now-what-do-we-do-simon-wilison-on-the-lenny-s-podcast
-tags:
-description: "Coding is solved: Now what do we do? Simon Wilison on the Lenny’s Podcast"
-hash: 33fa3d15ab5ac001d6129c80edeeeda022c81d82a3b7d72bec8ca395c142addf
+tags: 
+title: "Coding is solved: Now what do we do? Simon Wilison on the Lenny’s Podcast"
 ---
 My thoughts on [Coding is solved: Now what do we do? Simon Wilison on the Lenny’s Podcast](https://youtu.be/izuAcwXLDso): Coding is solved: Now what do we do? Simon Wilison on the Lenny’s Podcast
 

@@ -1,16 +1,16 @@
 ---
-title: "The little thingies you used to play with"
-date: 2026-12-04
-link: "https://himanshusinghbisht.substack.com/p/the-little-thingies-you-used-to-play"
-status: published
 image_url: "https://substackcdn.com/image/fetch/$s_!Ie8h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7bf71c4-558f-4eb8-8c8a-4bb1fbe51b15_655x468.jpeg"
 source: newsletter
-newsletter: techstructive-weekly-122
 type: links
 slug: the-little-thingies-you-used-to-play-with
-tags:
+tags: 
 description: "It’s a rainy day, you come home early."
-hash: b875d797f1995c875457a229076ffe734e834b119c0fa726825bff48c53d3ca0
+date: 2026-12-04
+status: published
+newsletter: techstructive-weekly-122
+hash: 8b711e00a4820b3257aa52b932f7a07989f1efb45e5c752cfbd2f8c0b56a0a1a
+title: "The little thingies you used to play with"
+link: "https://himanshusinghbisht.substack.com/p/the-little-thingies-you-used-to-play"
 ---
 My thoughts on [The little thingies you used to play with](https://himanshusinghbisht.substack.com/p/the-little-thingies-you-used-to-play): The little thingies you used to play with
 

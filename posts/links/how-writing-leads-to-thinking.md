@@ -1,16 +1,16 @@
 ---
-title: "How writing leads to thinking"
-date: 2026-12-04
-link: "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-status: published
-image_url: ""
 source: newsletter
-newsletter: techstructive-weekly-122
 type: links
 slug: how-writing-leads-to-thinking
-tags:
 description: "How writing leads to thinking"
-hash: ae500b99f9517cc9020971ca5c31b7d38163afd0b9eb9ca3b176804ce8cead87
+title: "How writing leads to thinking"
+status: published
+newsletter: techstructive-weekly-122
+tags: 
+hash: c5975aa89754d30776329a7f3b75cabd9e431fa89dac5c58481b2a42f865fde4
+date: 2026-12-04
+link: "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+image_url: ""
 ---
 My thoughts on [How writing leads to thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/): How writing leads to thinking
 

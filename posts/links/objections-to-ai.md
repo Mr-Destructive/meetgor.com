@@ -1,16 +1,16 @@
 ---
-title: "Objections to AI"
+slug: objections-to-ai
+description: "A document to save me time arguing about this."
 date: 2026-12-04
-link: "https://eugenrochko.com/robots"
 status: published
-image_url: "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg"
-source: newsletter
 newsletter: techstructive-weekly-122
 type: links
-slug: objections-to-ai
-tags:
-description: "A document to save me time arguing about this."
-hash: f8d60acc2abd8f431c82e9feed686bc2f81e5d9891056dad255e50384cadcdd2
+tags: 
+hash: 470aafe8098060a8ef916e04034e350b6719086e90fac71b4ab405576b09ab60
+title: "Objections to AI"
+link: "https://eugenrochko.com/robots"
+image_url: "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg"
+source: newsletter
 ---
 My thoughts on [Objections to AI](https://eugenrochko.com/robots): Objections to AI
 
