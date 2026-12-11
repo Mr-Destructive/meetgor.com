@@ -1,11 +1,11 @@
 ---
 image_url: 'https://calv.info/api/og?title=Reflections%20on%20OpenAI'
-source: newsletter
-date: 2025-07-19
 slug: reflections-on-openai
-description: 'Reflections on OpenAI'
 status: published
 link: 'https://calv.info/openai-reflections'
+source: newsletter
+date: 2025-07-19
+description: 'Reflections on OpenAI'
 tags: 
 newsletter: 2025-07-19-techstructive-weekly-51
 type: links
