@@ -19,13 +19,20 @@ jobs:
         run: |
           echo "📰 Calling Netlify newsletter function..."
           
-          curl -X POST \
+          # -f fails the step on a non-2xx, so a broken function shows up red
+          # instead of looking like "no new posts".
+          curl -fsS --retry 3 --retry-delay 10 --max-time 120 -X POST \
             "${NETLIFY_SITE_URL}/.netlify/functions/newsletter" \
             -H "Content-Type: application/json" \
-            -s > /tmp/response.json
-          
-          echo "✅ Response received"
-          head -c 200 /tmp/response.json
+            -o /tmp/response.json
+
+          if ! jq -e '.posts | type == "array"' /tmp/response.json > /dev/null; then
+            echo "::error::Unexpected response from newsletter function"
+            head -c 500 /tmp/response.json
+            exit 1
+          fi
+
+          echo "✅ Response received: $(jq '.posts | length' /tmp/response.json) posts"
 
       - name: Set up Go
         uses: actions/setup-go@v4
