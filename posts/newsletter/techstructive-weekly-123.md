@@ -1,15 +1,15 @@
 ---
 title: "Techstructive Weekly #123"
-date: 2026-12-11
 slug: techstructive-weekly-123
 type: newsletter
 status: published
-source: newsletter
 canonical_url: https://techstructively.substack.com/p/techstructive-weekly-123
 description: "Building, Reading and writing code by hand after a year, amongst the other things created and shipped in the week from 6th to 12th December 2026"
 tags: ["newsletter", "substack"]
+date: 2026-12-11
+source: newsletter
+hash: 687c58068df336a8498dc069f61255b7122f46f1e54fe0f555c79f6624b3ecf9
 ---
-
 ## Week #123
 
 It was a great week, and what a number 123. Let’s go!

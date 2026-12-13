@@ -1,16 +1,16 @@
 ---
-title: "Theo: I think I am Addicted to Neon"
-date: 2026-12-11
 link: "https://youtu.be/fpjDwg-1ATA"
-status: published
-image_url: "https://i.ytimg.com/vi/fpjDwg-1ATA/hqdefault.jpg"
 source: newsletter
 newsletter: techstructive-weekly-123
 type: links
+tags: 
+status: published
+image_url: "https://i.ytimg.com/vi/fpjDwg-1ATA/hqdefault.jpg"
 slug: theo-i-think-i-am-addicted-to-neon
-tags:
 description: "Theo: I think I am Addicted to Neon"
-hash: 6bcbd19e6cd34ed2e90af999826a508f7468dd60d5b75ca4822b9c0ece2b8de7
+hash: d4585342fb23788c4a584383487ec5458180cdfdaf97319c48caf8ad1d5ca005
+title: "Theo: I think I am Addicted to Neon"
+date: 2026-12-11
 ---
 My thoughts on [Theo: I think I am Addicted to Neon](https://youtu.be/fpjDwg-1ATA): Theo: I think I am Addicted to Neon
 

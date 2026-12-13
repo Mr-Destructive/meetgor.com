@@ -1,16 +1,16 @@
 ---
-title: "They are vibecoding in the field"
+type: links
+slug: they-are-vibecoding-in-the-field
+tags: 
+hash: abd7247da744f8a5632cb740932e11808cbf343ec826eae2ac06922b15fdf0ff
 date: 2026-12-11
 link: "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
 status: published
-image_url: ""
 source: newsletter
-newsletter: techstructive-weekly-123
-type: links
-slug: they-are-vibecoding-in-the-field
-tags:
 description: "They are vibecoding in the field"
-hash: fdfdf4742a3fe5406d6097e014cb3085f66bd1fe7d1516ed89de2ca903f34a2f
+title: "They are vibecoding in the field"
+image_url: ""
+newsletter: techstructive-weekly-123
 ---
 My thoughts on [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/): They are vibecoding in the field
 

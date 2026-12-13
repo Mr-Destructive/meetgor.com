@@ -1,16 +1,16 @@
 ---
 title: "A crisis of meaning"
 date: 2026-12-11
-link: "https://medium.com/@fluxusars/a-crisis-of-meaning-cbdaa8bf005a"
-status: published
-image_url: ""
 source: newsletter
 newsletter: techstructive-weekly-123
 type: links
 slug: a-crisis-of-meaning
-tags:
+link: "https://medium.com/@fluxusars/a-crisis-of-meaning-cbdaa8bf005a"
+status: published
+image_url: ""
+tags: 
 description: "A crisis of meaning"
-hash: 0d90547f7bac1db9637df4878fbdb8152d926584e901080241a3f4f8a7a58905
+hash: fa56ffa81d55961d4be7c54a7e30b65e68812f865ca1dfebe64f855fccc22b74
 ---
 My thoughts on [A crisis of meaning](https://medium.com/@fluxusars/a-crisis-of-meaning-cbdaa8bf005a): A crisis of meaning
 

@@ -1,5 +1,5 @@
 ---
-status: published
+title: 'Thoughts on motivation and my 40 year-old career'
 slug: thoughts-on-motivation-and-my-40-year-old-career
 date: 2025-07-12
 source: newsletter
@@ -8,8 +8,8 @@ tags:
 newsletter: 2025-07-12-techstructive-weekly-50
 hash: 41db6293471341b9d4ecc571c8dbf691539e019bde36e6823487c3e470f9925f
 type: links
+status: published
 description: 'Thoughts on motivation and my 40 year-old career'
-title: 'Thoughts on motivation and my 40 year-old career'
 ---
 ## Commentary
 
