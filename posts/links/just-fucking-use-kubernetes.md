@@ -1,16 +1,16 @@
 ---
-slug: just-fucking-use-kubernetes
-tags: 
 link: 'https://waylonwalker.com/just-fucking-use-kubernetes/'
 type: links
 source: newsletter
 title: 'Just fucking use Kubernetes'
+description: 'Just fucking use Kubernetes'
+slug: just-fucking-use-kubernetes
 date: 2025-07-05
 newsletter: 2025-07-05-techstructive-weekly-49
 status: published
 hash: df541f3607fdfc897060ef8988d8a768b2eb5be7249fad0c092baa043369bdb1
-description: 'Just fucking use Kubernetes'
 image_url: 'https://shots.waylonwalker.com/shot/?url=https://waylonwalker.com/just-fucking-use-kubernetes/og/&height=600&width=1200&scaled_width=1200&scaled_height=600&format=jpg'
+tags: 
 ---
 ## Commentary
 
