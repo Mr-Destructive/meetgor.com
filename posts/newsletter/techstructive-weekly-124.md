@@ -1,15 +1,15 @@
 ---
-title: "Techstructive Weekly #124"
-date: 2026-12-18
-slug: techstructive-weekly-124
-type: newsletter
-status: published
-source: newsletter
 canonical_url: https://techstructively.substack.com/p/techstructive-weekly-124
 description: "Reading and Watching the AI apocalypse in tech, understanding LLMs and RSI among the other things built and explored in the week from 13th to 19th December 2026"
 tags: ["newsletter", "substack"]
+title: "Techstructive Weekly #124"
+date: 2026-12-18
+type: newsletter
+status: published
+hash: 7687924a010a0cc24e97d24e58386aa6954169a2d06103a84860542ec04c11db
+slug: techstructive-weekly-124
+source: newsletter
 ---
-
 ## Week #124
 
 It was a exciting week. I learned and experimented with AI a lot. It might be a continued stretch of AI psychosis week. I think November-December is a AI Psychosis month, it was in 2025, and in 2026 its not stopping.

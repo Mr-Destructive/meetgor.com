@@ -1,16 +1,16 @@
 ---
+type: links
+slug: there-is-no-real-opensource-skydive-alternative
+status: published
+tags: 
+description: "There is no real opensource skydive alternative"
+hash: ddf3cc41d1dd2af8c1ec266ba5dd3fc967adf0ce486bafde7383a98bf43c5e68
 title: "There is no real opensource skydive alternative"
 date: 2026-12-18
 link: "https://x.com/_dominikbraun/status/2133527918538051689"
-status: published
 image_url: ""
 source: newsletter
 newsletter: techstructive-weekly-124
-type: links
-slug: there-is-no-real-opensource-skydive-alternative
-tags:
-description: "There is no real opensource skydive alternative"
-hash: 5e6dc50cffda62723d38cb7f9089c552af142c884feb8755d45d1b6d435b0c69
 ---
 My thoughts on [There is no real opensource skydive alternative](https://x.com/_dominikbraun/status/2133527918538051689): There is no real opensource skydive alternative
 

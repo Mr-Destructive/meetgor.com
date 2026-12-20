@@ -1,16 +1,16 @@
 ---
+type: links
+description: "CS50 Season 1 Episode 5: Post quantam cryptography, Math of Avengers, SQLite and Vibe coding"
+hash: 048f477f7613f5f73f00ba0c2c369c4a6cab489bca7d48c31500318114d84ede
 title: "CS50 Season 1 Episode 5: Post quantam cryptography, Math of Avengers, SQLite and Vibe coding"
-date: 2026-12-18
 link: "https://youtu.be/BSrsknllPDk"
+source: newsletter
+slug: cs50-season-1-episode-5-post-quantam-cryptography-math-of-avengers-sqlite-and-vibe-coding
+tags: 
+date: 2026-12-18
 status: published
 image_url: "https://i.ytimg.com/vi/BSrsknllPDk/hqdefault.jpg"
-source: newsletter
 newsletter: techstructive-weekly-124
-type: links
-slug: cs50-season-1-episode-5-post-quantam-cryptography-math-of-avengers-sqlite-and-vibe-coding
-tags:
-description: "CS50 Season 1 Episode 5: Post quantam cryptography, Math of Avengers, SQLite and Vibe coding"
-hash: e782585a618b0548e6164f0075fea24ff35cb38226bacd319344558af8e4eca2
 ---
 My thoughts on [CS50 Season 1 Episode 5: Post quantam cryptography, Math of Avengers, SQLite and Vibe coding](https://youtu.be/BSrsknllPDk): CS50 Season 1 Episode 5: Post quantam cryptography, Math of Avengers, SQLite and Vibe coding
 

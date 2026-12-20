@@ -1,16 +1,16 @@
 ---
-title: "Pangram Bounty Claimed"
-date: 2026-12-18
-link: "https://www.pangram.com/blog/false-positive-bounty-update-2026"
-status: published
-image_url: "https://cdn.sanity.io/images/6vunltag/production/cbd8fbb4591a1577dda6cc5c8da0b1adf96e0bff-1600x836.png?fit=max&w=1200&fm=jpg&q=90"
-source: newsletter
-newsletter: techstructive-weekly-124
 type: links
 slug: pangram-bounty-claimed
-tags:
+tags: 
+hash: 6aed0c0dd55ef0bdd08b2b05f03158f01a04ccbf9b7256cb9564697e63dd5797
+title: "Pangram Bounty Claimed"
+link: "https://www.pangram.com/blog/false-positive-bounty-update-2026"
+image_url: "https://cdn.sanity.io/images/6vunltag/production/cbd8fbb4591a1577dda6cc5c8da0b1adf96e0bff-1600x836.png?fit=max&w=1200&fm=jpg&q=90"
+newsletter: techstructive-weekly-124
 description: "Our false positive bounty has been claimed!"
-hash: 66482587e53f6f8add972545a890ff70d7f18dbb19c0c93573b090270f9d38a3
+date: 2026-12-18
+status: published
+source: newsletter
 ---
 My thoughts on [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026): Pangram Bounty Claimed
 

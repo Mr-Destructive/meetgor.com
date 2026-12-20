@@ -1,16 +1,16 @@
 ---
-title: "Theo Reacting to Skydive: This might change computer use forever"
+newsletter: techstructive-weekly-124
+hash: cebf19227115018d8aac659f5ef32ffc8d2593cf59d3f7741989e591b656c006
 date: 2026-12-18
 link: "https://youtu.be/UJMrCTgJi0I"
 status: published
-image_url: "https://i.ytimg.com/vi/UJMrCTgJi0I/hqdefault.jpg"
 source: newsletter
-newsletter: techstructive-weekly-124
 type: links
 slug: theo-reacting-to-skydive-this-might-change-computer-use-forever
-tags:
+tags: 
 description: "Theo Reacting to Skydive: This might change computer use forever"
-hash: 5693e3ec6c4274d515ef5ba2a58e7ab002bddb8be259dc20e7ae66639b4b68c4
+title: "Theo Reacting to Skydive: This might change computer use forever"
+image_url: "https://i.ytimg.com/vi/UJMrCTgJi0I/hqdefault.jpg"
 ---
 My thoughts on [Theo Reacting to Skydive: This might change computer use forever](https://youtu.be/UJMrCTgJi0I): Theo Reacting to Skydive: This might change computer use forever
 

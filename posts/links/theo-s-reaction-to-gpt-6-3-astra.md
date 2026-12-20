@@ -1,16 +1,16 @@
 ---
-title: "Theo’s reaction to GPT 6.3 Astra"
-date: 2026-12-18
-link: "https://youtu.be/yvVo3eq0UKE"
-status: published
 image_url: "https://i.ytimg.com/vi/yvVo3eq0UKE/hqdefault.jpg"
-source: newsletter
 newsletter: techstructive-weekly-124
 type: links
 slug: theo-s-reaction-to-gpt-6-3-astra
-tags:
+date: 2026-12-18
+link: "https://youtu.be/yvVo3eq0UKE"
+source: newsletter
+tags: 
 description: "Theo’s reaction to GPT 6.3 Astra"
-hash: 5bbb60ff3fad926a26160e422bc0e96cdd5864e9831cd8c6b23e9ae73c91709e
+hash: 30d1431a350aaaed7a82c90f42b3cd4134260749773d80c0bac265d82b112d74
+title: "Theo’s reaction to GPT 6.3 Astra"
+status: published
 ---
 My thoughts on [Theo’s reaction to GPT 6.3 Astra](https://youtu.be/yvVo3eq0UKE): Theo’s reaction to GPT 6.3 Astra
 
