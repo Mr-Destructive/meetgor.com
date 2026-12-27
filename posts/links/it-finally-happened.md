@@ -1,16 +1,16 @@
 ---
 title: "It finally happened"
-date: 2026-12-25
-link: "https://youtu.be/4I3xRJ5xwtA?si=8cSGqWoYoSLyrr3m"
-status: published
 image_url: "https://i.ytimg.com/vi/4I3xRJ5xwtA/hqdefault.jpg"
 source: newsletter
 newsletter: techstructive-weekly-125
 type: links
+tags: 
+hash: 939b8a89fcc0aa238183be3323e5bf9f75accda6eab1cae7b7c683b448369b1c
+date: 2026-12-25
+link: "https://youtu.be/4I3xRJ5xwtA?si=8cSGqWoYoSLyrr3m"
+status: published
 slug: it-finally-happened
-tags:
 description: "It finally happened"
-hash: 0092a9c69f56e815519aa916025b16b9424f74c754f4d50126107b54efe65b82
 ---
 My thoughts on [It finally happened](https://youtu.be/4I3xRJ5xwtA?si=8cSGqWoYoSLyrr3m): It finally happened
 

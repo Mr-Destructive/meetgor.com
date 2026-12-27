@@ -1,16 +1,16 @@
 ---
-title: "How to be a great engineer in the AI Era"
 date: 2026-12-25
 link: "https://youtu.be/qHrXR1KYVjg?si=TMykH_pS7rlDJozn"
-status: published
 image_url: "https://i.ytimg.com/vi/qHrXR1KYVjg/hqdefault.jpg"
 source: newsletter
 newsletter: techstructive-weekly-125
 type: links
+hash: 4a7a190aa123a844ba31badb814f653aa978f613c97fac85fea8fb691d346026
+title: "How to be a great engineer in the AI Era"
+status: published
 slug: how-to-be-a-great-engineer-in-the-ai-era
-tags:
+tags: 
 description: "How to be a great engineer in the AI Era"
-hash: fd4f7cce250f95e37f9490037246577c5586e750ccc0564a3d53e4daf89975ae
 ---
 My thoughts on [How to be a great engineer in the AI Era](https://youtu.be/qHrXR1KYVjg?si=TMykH_pS7rlDJozn): How to be a great engineer in the AI Era
 

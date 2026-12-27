@@ -2,15 +2,15 @@
 title: "On being hopeful"
 date: 2026-12-25
 link: "https://andypiper.co.uk/2026/12/13/on-being-hopeful/?utm_source=linkedin&utm_medium=jetpack_social"
-status: published
 image_url: ""
-source: newsletter
 newsletter: techstructive-weekly-125
 type: links
 slug: on-being-hopeful
-tags:
+status: published
+source: newsletter
+tags: 
 description: "On being hopeful"
-hash: 4a609ece605a78ac5fa0a7c64c3ae0114ea4da426d452763bcf00a328858012a
+hash: 2742fdd47c896836fa1931f17f5f5097474d3f2ee83eb8e2b1b16137bd6d76e2
 ---
 My thoughts on [On being hopeful](https://andypiper.co.uk/2026/12/13/on-being-hopeful/?utm_source=linkedin&utm_medium=jetpack_social): On being hopeful
 

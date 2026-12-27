@@ -1,15 +1,15 @@
 ---
+type: newsletter
+source: newsletter
+canonical_url: https://techstructively.substack.com/p/techstructive-weekly-125
+tags: ["newsletter", "substack"]
 title: "Techstructive Weekly #125"
 date: 2026-12-25
 slug: techstructive-weekly-125
-type: newsletter
 status: published
-source: newsletter
-canonical_url: https://techstructively.substack.com/p/techstructive-weekly-125
 description: "A bit of huffy week, read and worked among the other things watche and learnt in the week from 20th December to 26th December 2026"
-tags: ["newsletter", "substack"]
+hash: cad41d64da93ecb1c79d8a715a1eaade1aa5d0d35ed2996fa0e5313c6d7b1779
 ---
-
 ## Week #125
 
 It was a fun week. A long weekend ahead.
