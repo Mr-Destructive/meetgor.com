@@ -1,16 +1,16 @@
 ---
-description: "\"People who don't use AI will be left behind\", they say.
-tags: 
 title: "People who don’t use AI will get left behind"
-hash: 030cac211ea14f18c2dad36252054037e3fad8d690328c07e72357c11f7768de
 image_url: "/static/og-image.png"
-slug: people-who-don-t-use-ai-will-get-left-behind
 source: newsletter
 date: 2026-05-01
-type: links
 link: "https://migrainebrain.bearblog.dev/people-who-dont-use-ai-will-be-left-behind/"
-status: published
 newsletter: techstructive-weekly-92
+description: "\"People who don't use AI will be left behind\", they say.
+hash: 030cac211ea14f18c2dad36252054037e3fad8d690328c07e72357c11f7768de
+slug: people-who-don-t-use-ai-will-get-left-behind
+type: links
+status: published
+tags: 
 ---
 My thoughts on [People who don’t use AI will get left behind](https://migrainebrain.bearblog.dev/people-who-dont-use-ai-will-be-left-behind/): People who don’t use AI will get left behind
 
